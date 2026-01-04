@@ -33,7 +33,7 @@ The dataset includes customer demographics, purchase-level details, discount usa
 - Increase visibility of top-performing and highly rated products in campaigns
 
 ## Dashboard
-
+![image alt](https://github.com/shubham0-19/customer-behavior-analysis-sql-python-powerbi/blob/67dcafec57c9080e1c81a2756e508a4b5af81efe/Images/Dasboard.png)
 1. The Power BI dashboard provides an interactive view of:
 2. Customer distribution and segmentation
 3. Revenue trends by category and age group
